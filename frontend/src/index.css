@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+}
+
+@layer base {
+  * {
+    font-family: "Inter", "Noto Sans SC", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply bg-white/90 border border-slate-200 shadow-sm backdrop-blur;
+  }
+
+  .glass-panel {
+    @apply bg-white/70 border border-white/60 backdrop-blur;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  }
+
+  .neon-ring {
+    box-shadow:
+      0 10px 40px rgba(59, 130, 246, 0.25),
+      0 0 0 1px rgba(59, 130, 246, 0.2),
+      0 0 25px rgba(16, 185, 129, 0.25);
+  }
+
+  .platform-chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold border;
+  }
+
+  .platform-chip.ps {
+    background-color: #e9f0ff;
+    color: #133c7c;
+    border-color: #c8dbff;
+  }
+
+  .platform-chip.xbox {
+    background-color: #e6f6e8;
+    color: #0f6a12;
+    border-color: #c4e8c9;
+  }
+
+  .platform-chip.both {
+    background: linear-gradient(135deg, #e9f0ff 0%, #e9f0ff 50%, #e6f6e8 50%, #e6f6e8 100%);
+    color: #0b2d05;
+    border-color: #cde7cf;
+  }
+
+  .age-badge {
+    @apply inline-flex items-center justify-center rounded border px-2 py-0.5 text-[11px] font-bold uppercase tracking-tight;
+  }
+
+  .age-18 {
+    background-color: #dc2626;
+    border-color: #b91c1c;
+    color: #fff;
+  }
+
+  .age-16 {
+    background-color: #d97706;
+    border-color: #b45309;
+    color: #fff;
+  }
+
+  .age-12 {
+    background-color: #059669;
+    border-color: #047857;
+    color: #fff;
+  }
+
+  .age-7 {
+    background-color: #0891b2;
+    border-color: #0e7490;
+    color: #fff;
+  }
+
+  .age-all {
+    background-color: #2563eb;
+    border-color: #1d4ed8;
+    color: #fff;
+  }
+
+  .tag-pill {
+    @apply inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors;
+  }
+
+  .tag-soft {
+    @apply bg-slate-100 text-slate-700 border-slate-200;
+  }
+
+  .tag-soft.active {
+    @apply bg-blue-600 text-white border-blue-700 shadow-sm;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  }
+}
